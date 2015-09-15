@@ -11,11 +11,11 @@ Xamarin Studio and Visual Studio with the Xamarin addon will both periodically a
 
 | OS X		| Windows	|
 | :----: 	| :-------:	|
-| ![image](https://github.com/xamarin/demo-xamarincrm/blob/master/src/MobileApp/markdown-graphics/XamarinCRM_UpdateCheck_OSX.png)		| ![](https://github.com/xamarin/demo-xamarincrm/blob/master/src/MobileApp/markdown-graphics/XamrinCRM_UpdateCheck_Windows.png)		|
+| [[images/XamarinCRM_UpdateCheck_OSX.png]]		| [[images/XamrinCRM_UpdateCheck_Windows.png]]		|
 
 ##2 - Xamarin Android Player
 
-![](https://github.com/xamarin/demo-xamarincrm/blob/master/src/MobileApp/markdown-graphics/XamarinCRM_AndroidPlayer.png)
+[[images/XamarinCRM_AndroidPlayer.png]]
 
 **Download & Install:** [Install](http://developer.xamarin.com/guides/android/getting_started/installation/android-player/) the Xamarin Android player for OS X or Windows to debug on an Android simulator.
 
@@ -52,11 +52,11 @@ The following debugging guides are for users running Windows and Visual Studio i
 ###iOS
 Make sure the iOS Build Host is running on the Mac host and Visual Studio is connected.  Right-click on the MobileCRM.iOS project and set it as the Startup Project.
 
-![](https://github.com/xamarin/demo-xamarincrm/blob/master/src/MobileApp/markdown-graphics/XamarinCRM_SetAsStartupProject_iOS.png)
+[[images/XamarinCRM_SetAsStartupProject_iOS.png]]
 
 Select the iOS device and press F5 to start debugging.
 
-![](https://github.com/xamarin/demo-xamarincrm/blob/master/src/MobileApp/markdown-graphics/XamarinCRM_DeviceSelect_iOS.png)
+[[images/XamarinCRM_DeviceSelect_iOS.png]]
 
 ###Android
 
@@ -68,12 +68,12 @@ On the Windows instance, open a command window where the Android SDK is installe
 
 Find the IP address of the Android Player by opening the Device Details.
 
-![](https://github.com/xamarin/demo-xamarincrm/blob/master/src/MobileApp/markdown-graphics/XamarinCRM_AndroidPlayer.png)
+[[images/XamarinCRM_AndroidPlayer.png]]
 
 Type: “**adb connect xxx.xxx.xxx.xxx**” where xxx is the IP address of the Android Player.
 
 When Visual Studio is started it will show the Android Player instance as a device.  If the device does not show up in the list try closing and restarting Visual Studio.
 
-![](https://github.com/xamarin/demo-xamarincrm/blob/master/src/MobileApp/markdown-graphics/XamarinCRM_ADBConnect.png)
+[[images/XamarinCRM_ADBConnect.png]]
 
-![](https://github.com/xamarin/demo-xamarincrm/blob/master/src/MobileApp/markdown-graphics/XamarinCRM_DeviceSelect_Android.png)
+[[images/XamarinCRM_DeviceSelect_Android.png]]
