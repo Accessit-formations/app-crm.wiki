@@ -27,22 +27,22 @@ Xamarin CRM is a demo app whose imagined purpose is to serve the mobile workforc
 
 ####Highlights
 ######Over 95% shared code between platforms:
-<img src="../../wiki/images/XamarinCRM_shared_code.png" alt="Over 95% shared code" width="75%">
+[[images/XamarinCRM_shared_code.png|alt=Over 95% shared code]]
 
 ######Natively rendered controls:
-<img src="../../wiki/images/XamarinCRM_native_controls.png" alt="Natively rendered controls" width="50%">
+[[images/XamarinCRM_native_controls.png|alt=Natively rendered controls|width=450px]]
 
 ######OAuth authentication using Microsoft's ADAL (Active Directory Authentication Library):
-<img src="../../wiki/images/XamarinCRM_authentication.png" alt="ADAL OAuth authentication" width="50%">
+[[images/XamarinCRM_authentication.png|alt=ADAL OAuth authentication|width=450px]]
 
 ######Beautiful charts with Syncfusion Essential Studio:
-<img src="../../wiki/images/XamarinCRM_graphs.png" alt="Syncfusion charts" width="100%">
+[[images/XamarinCRM_graphs.png|alt=Syncfusion charts|width=900px]]
 
 ######Native mapping on each platform:
-<img src="../../wiki/images/XamarinCRM_native_maps.png" alt="Native mapping" width="50%">
+[[images/XamarinCRM_native_maps.png|alt=Native mapping|width=450px]]
 
 ######Easy list views with data-binding:
-<img src="../../wiki/images/XamarinCRM_bindable_list.png" alt="Easy list data-binding" width="50%">
+[[images/XamarinCRM_bindable_list.png|alt=Easy list data-binding|width=450px]]
 
 ##Azure Mobile Service for data (.NET backend)
 ####[Setup Instructions (coming soon)](https://github.com/xamarin/demo-xamarincrm/wiki/Setup-Xamarin-CRM-Azure-Mobile-Service-for-product-catalog-data)
