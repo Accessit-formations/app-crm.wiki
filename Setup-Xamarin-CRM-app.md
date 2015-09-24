@@ -8,4 +8,4 @@
 
 #Azure Mobile Service development environment setup
 
-###[Azure-Mobile-Service](Setup-Xamarin-CRM-Azure-Mobile-Service-for-backend-data)
+###[Azure Mobile Service](Setup-Xamarin-CRM-Azure-Mobile-Service-for-backend-data)
