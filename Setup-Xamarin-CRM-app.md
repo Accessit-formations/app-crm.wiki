@@ -1,4 +1,4 @@
-##You can build and run the mobile app in one of two ways:
+##You can build and run the Xamarin mobile app in one of two ways:
 
 ###[Xamarin Studio on OS X](Setup-Xamarin-CRM-app-for-Xamarin-Studio-on-OS-X)
 
