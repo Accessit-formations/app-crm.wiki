@@ -45,7 +45,7 @@ Xamarin CRM is a demo app whose imagined purpose is to serve the mobile workforc
 [[images/XamarinCRM_bindable_list.png|alt=Easy list data-binding|width=450px]]
 
 ##Azure Mobile Service for data (.NET backend)
-####[Setup Instructions (coming soon)](Setup-Xamarin-CRM-Azure-Mobile-Service-for-product-catalog-data)
+####[Setup Instructions](Setup-Xamarin-CRM-Azure-Mobile-Service-for-backend-data)
 
 ####Service API documentation:
 ######URL: https://xamarincrmv2dataservice.azure-mobile.net/help
