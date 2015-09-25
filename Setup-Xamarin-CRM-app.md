@@ -4,6 +4,6 @@
 
 ###[Visual Studio 2015 on Windows](Setup-Xamarin-CRM-app-for-Visual-Studio-2015-on-Windows)
 
-##Setup the mobile service
+##You can build and deploy the Azure Mobile Service with Visual Studio 2015 (optional):
 
 ###[Azure Mobile Service setup](Setup-Xamarin-CRM-Azure-Mobile-Service-for-backend-data)
