@@ -1,4 +1,4 @@
-1. Open the XamarinCRMv2DataService solution, and right click on the XamarinCRMv2DataService Project node. Select "Publish".
+1. Open the "XamarinCRMv2DataService" solution, and right click on the "XamarinCRMv2DataService" project node. Select "Publish".
 [[images/XamarinCRM_AMS_Publish_Menu.png]]
 
 2. In the Publish Web dialog, select Microsoft Azure Mobile Services as the publishing target:
