@@ -22,7 +22,8 @@
 8. When the publish is complete, a web browser will open and navigate to the service's URL. This web page tells you that the service is up and running, and also allows you to test the service right in the browser.
 [[images/XamarinCRM_WebInterface_001.png]]
 
-9. You've successfully published your service! You may now use the Xamarin CRM mobile app with this service.
+9. You've successfully published your service! You may now use the Xamarin CRM mobile app with this service!
+If you like, you may also click the "try it out" link on the page to interact with your service for testing and troubleshooting.
 
 ###Next Steps:
 
