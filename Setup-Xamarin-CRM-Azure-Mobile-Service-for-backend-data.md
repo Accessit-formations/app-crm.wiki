@@ -1,3 +1,11 @@
+####These instructions assume that:
+
+* You have Visual Studio 2015 installed
+* You have a Microsoft Azure account
+* You have setup a new Azure Mobile Service instance via the Azure web portal.
+
+***
+
 1. Open the "XamarinCRMv2DataService" solution, and right click on the "XamarinCRMv2DataService" project node. Select "Publish".
 [[images/XamarinCRM_AMS_Publish_Menu.png]]
 
@@ -30,5 +38,3 @@ If you like, you may also click the "try it out" link on the page to interact wi
 ###[Update the service URL and app key in your Xamarin mobile app project](Update-your-mobile-app-to-consume-the-Azure-Mobile-Service)
 
 ###[Learn more about using the provided web interface to interact with your service](Learn-about-the-Azure-Mobile-Service-web-interface)
-
-
