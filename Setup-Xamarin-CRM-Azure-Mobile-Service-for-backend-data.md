@@ -35,6 +35,6 @@ If you like, you may also click the "try it out" link on the page to interact wi
 
 ###Next Steps:
 
-###[Update the service URL and app key in your Xamarin mobile app project](Update-your-mobile-app-to-consume-the-Azure-Mobile-Service)
+####[Update the service URL and app key in your Xamarin mobile app project](Update-your-mobile-app-to-consume-the-Azure-Mobile-Service)
 
-###[Learn more about using the provided web interface to interact with your service](Learn-about-the-Azure-Mobile-Service-web-interface)
+####[Learn more about using the provided web interface to interact with your service](Learn-about-the-Azure-Mobile-Service-web-interface)
