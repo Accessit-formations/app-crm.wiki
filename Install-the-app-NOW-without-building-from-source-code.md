@@ -1,1 +1,0 @@
-The app will be available soon in the iOS and Android app stores. Stay tuned!
